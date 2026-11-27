@@ -40,3 +40,14 @@ func TestGetAllBooks(t *testing.T) {
 		t.Fatalf("want %#v, got %#v", want, got)
 	}
 }
+
+func TestGetBook(t *testing.T) {
+	want := books.Book{
+		Title:  "In the Company of Cheerful Ladies",
+		Author: "Alexander McCall Smith",
+		Copies: 1,
+		ID: "abc",
+	}
+
+	
+}
